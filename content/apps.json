@@ -26,7 +26,7 @@
         "Every play draws fresh countries and animals from the whole world, or you can pick a continent. Wrong cards grey out so you can try again. Text size runs from 100% to 300%, and there are colour themes and a reduce-motion setting.",
         "It plays offline once installed, with no account or sign-in. Sharing how you use the app is optional and off until you switch it on. Every game lists the sources of its facts, such as Natural Earth and United Nations statistics."
       ],
-      "pricing": "Free core, no ads, no tracking. An optional monthly subscription, Earth Atlas Plus (US$2.99 per month, no free trial, cancel any time in your store account), opens the rest of the app. Earlier Android versions instead have Capital Cities free, ads, and a one-time purchase for each other game. In the browser demo here every game can be tried free for 90 seconds.",
+      "pricing": "Free core, no ads, no tracking. An optional monthly subscription, Earth Atlas Plus (US$2.99 per month, no free trial, cancel any time in your store account), opens the rest of the app. In the browser demo here every game can be tried free for 90 seconds.",
       "games": [
         {
           "id": "capitals",
