@@ -86,7 +86,41 @@
         }
       ],
       "featureW": 1024,
-      "featureH": 500
+      "featureH": 500,
+      "shots": [
+        {
+          "src": "apps/earth-atlas/img/shots/phone-01-games.webp",
+          "alt": "Games tab: play your way around the world on a spinning globe"
+        },
+        {
+          "src": "apps/earth-atlas/img/shots/phone-02-mystery.webp",
+          "alt": "Mystery Landing: read the clues and find the hidden country"
+        },
+        {
+          "src": "apps/earth-atlas/img/shots/phone-03-courier.webp",
+          "alt": "Sky Courier: fly parcels across the globe with fuel and coins"
+        },
+        {
+          "src": "apps/earth-atlas/img/shots/phone-04-pin.webp",
+          "alt": "Pin Drop: drop a pin and see how close you land"
+        },
+        {
+          "src": "apps/earth-atlas/img/shots/phone-05-classical.webp",
+          "alt": "Classical course: learn every region, with explanations"
+        },
+        {
+          "src": "apps/earth-atlas/img/shots/phone-06-country.webp",
+          "alt": "Country page: facts with cited sources"
+        },
+        {
+          "src": "apps/earth-atlas/img/shots/phone-07-realworld.webp",
+          "alt": "Real-world missions: newsroom, supply and routes"
+        },
+        {
+          "src": "apps/earth-atlas/img/shots/phone-08-passport.webp",
+          "alt": "Passport: your stamps and planes"
+        }
+      ]
     }
   ]
 }

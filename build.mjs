@@ -207,6 +207,7 @@ if (apps.length) {
 <p class="lede">${esc(a.tagline)}</p><p class="app-meta">${statusBadge(a)} <span class="muted">${esc(a.platforms)}</span></p>${appActions(a)}
 <p class="muted app-links"><a href="${esc(a.privacy)}">Privacy policy</a> · <a href="${esc(a.support)}">App support</a></p></div></div>
 <section aria-labelledby="about-h"><h2 id="about-h">About the app</h2>${a.about.map(t => `<p>${esc(t)}</p>`).join('')}<p>${esc(a.pricing)}</p>${a.demo ? `<p class="muted">The browser demo runs the real app. Capital Cities plays in full; each of the other ten games can be tried free for 90 seconds of play here, and is opened in the app by Earth Atlas Plus.</p>` : ''}</section>
+${a.shots && a.shots.length ? `<section aria-labelledby="shots-h"><h2 id="shots-h">Screenshots</h2><ul class="shots">${a.shots.map(s => `<li><img src="${url(s.src)}" alt="${esc(s.alt)}" width="360" height="640" loading="lazy" decoding="async"></li>`).join('')}</ul></section>` : ''}
 <section aria-labelledby="games-h"><h2 id="games-h">The ${a.games.length} games</h2><ul class="grid grid--games">${a.games.map(g => gameCard(a, g)).join('')}</ul></section>
 </div>` }));
   }
