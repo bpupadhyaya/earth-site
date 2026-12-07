@@ -149,7 +149,7 @@ const storeLabels = a => STORES.filter(([k]) => a.stores && a.stores[k]).map(([k
 const statusBadge = a => storeLabels(a).map(b => b.live ? `<a class="badge" href="${esc(b.url)}" rel="noopener">${b.text}</a>` : `<span class="badge badge--coming">${b.text}</span>`).join(' ');
 const appActions = a => `<div class="actions">${a.demo ? `<a class="btn" href="${url(a.demo)}">Play the free browser demo</a>` : ''}</div>`;
 const appCard = (a, first = false) => `<li class="card card--app"><a class="cover" href="${url(appHref(a))}"><img class="app-feature" src="${url(a.feature)}" alt="${esc(a.featureAlt || a.name)}" width="${a.featureW}" height="${a.featureH}"${first ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async"><div class="app-head"><img class="app-icon" src="${url(a.icon)}" alt="" width="56" height="56" loading="lazy" decoding="async"><h3>${esc(a.name)}</h3></div></a>
-<p class="blurb">${esc(a.tagline)}</p><p class="app-meta">${statusBadge(a)} <span class="muted">${esc(a.platforms)} · ${a.games.length} games</span></p>${appActions(a)}</li>`;
+<p class="blurb">${esc(a.tagline)}</p><p class="app-meta">${statusBadge(a)} <span class="muted">${esc(a.platforms)} · ${a.games.length} ${a.gamesLabel || 'games'}</span></p>${appActions(a)}</li>`;
 const gameCard = (a, g) => `<li class="card card--game"><img class="game-icon" src="${url(`apps/${a.id}/img/${g.id}.webp`)}" alt="" width="64" height="64" loading="lazy" decoding="async"><h3>${esc(g.title)}</h3><p class="blurb">${esc(g.blurb)}</p><div class="count">${g.free ? 'Free to play' : 'Included with Earth Atlas Plus'}</div></li>`;
 const appsSection = apps.length ? `<section aria-labelledby="apps-h">
 <div class="section-head"><h2 id="apps-h">Apps</h2><a href="${url('apps/')}">All apps</a></div>
@@ -206,9 +206,9 @@ if (apps.length) {
 <div class="app-hero-text"><div class="app-head"><img class="app-icon app-icon--lg" src="${url(a.icon)}" alt="" width="84" height="84" fetchpriority="high" decoding="async"><h1>${esc(a.name)}</h1></div>
 <p class="lede">${esc(a.tagline)}</p><p class="app-meta">${statusBadge(a)} <span class="muted">${esc(a.platforms)}</span></p>${appActions(a)}
 <p class="muted app-links"><a href="${esc(a.privacy)}">Privacy policy</a> · <a href="${esc(a.support)}">App support</a></p></div></div>
-<section aria-labelledby="about-h"><h2 id="about-h">About the app</h2>${a.about.map(t => `<p>${esc(t)}</p>`).join('')}<p>${esc(a.pricing)}</p>${a.demo ? `<p class="muted">The browser demo runs the real app. Capital Cities plays in full; each of the other ten games can be tried free for 90 seconds of play here, and is opened in the app by Earth Atlas Plus.</p>` : ''}</section>
+<section aria-labelledby="about-h"><h2 id="about-h">About the app</h2>${a.about.map(t => `<p>${esc(t)}</p>`).join('')}<p>${esc(a.pricing)}</p>${a.demo ? `<p class="muted">The browser demo is an earlier version with picture games only: Capital Cities plays in full and the others can be tried for 90 seconds of play. The globe games, the Classical and Real World views and the passport are in the app.</p>` : ''}</section>
 ${a.shots && a.shots.length ? `<section aria-labelledby="shots-h"><h2 id="shots-h">Screenshots</h2><ul class="shots">${a.shots.map(s => `<li><img src="${url(s.src)}" alt="${esc(s.alt)}" width="360" height="640" loading="lazy" decoding="async"></li>`).join('')}</ul></section>` : ''}
-<section aria-labelledby="games-h"><h2 id="games-h">The ${a.games.length} games</h2><ul class="grid grid--games">${a.games.map(g => gameCard(a, g)).join('')}</ul></section>
+<section aria-labelledby="games-h"><h2 id="games-h">The ${a.games.length} ${a.gamesLabel || 'games'}</h2><ul class="grid grid--games">${a.games.map(g => gameCard(a, g)).join('')}</ul></section>
 </div>` }));
   }
 }

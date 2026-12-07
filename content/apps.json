@@ -3,7 +3,7 @@
     {
       "id": "earth-atlas",
       "name": "Earth Atlas: Picture Games",
-      "tagline": "Play the planet: country maps, flags, animals, rivers and mountains. Offline.",
+      "tagline": "Learn world geography by playing: a 3D globe, mystery countries, passport stamps and picture games on real maps. Works offline.",
       "platforms": "iPhone, iPad & Android",
       "stores": {
         "googlePlay": {
@@ -22,22 +22,18 @@
       "privacy": "https://bpupadhyaya.github.io/privacy-earth-atlas.html",
       "support": "https://bpupadhyaya.github.io/app-support-earth-atlas.html",
       "about": [
-        "Earth Atlas: Picture Games is a set of geography games on real maps. See a country on its map and flag, a river's path or a mountain's country, then tap the city, animal, river, mountain, climate or neighbour that belongs to it.",
-        "Every play draws fresh countries and animals from the whole world, or you can pick a continent. Wrong cards grey out so you can try again. Text size runs from 100% to 300%, and there are colour themes and a reduce-motion setting.",
-        "It plays offline once installed, with no account or sign-in. Sharing how you use the app is optional and off until you switch it on. Every game lists the sources of its facts, such as Natural Earth and United Nations statistics."
+        "Spin a 3D globe, land on mystery countries, collect passport stamps and discover capitals, borders, summits, rivers, climates and more. Nothing is timed, nothing is lost when you miss, and every answer comes with an explanation.",
+        "Games: Mystery Landing, Sky Courier, Pin Drop, Globe Hunt, an optional Challenge setting, Summit and River Hunt, and ten picture games on real maps. Classical view: a course that goes through the world region by region with visual quizzes on the globe. Real World view: Newsroom Desk, Supply Planner and Route Builder.",
+        "There is a country atlas of 195 countries and a passport for the countries you find. Choose how deep to go, from First steps to Specialist. Text size runs from 100% to 300%, game sounds can be switched off and there is a reduce-motion setting.",
+        "It works offline, with no account. Sharing how you use the app is optional and off until you switch it on. Facts name their open sources, including Natural Earth and United Nations statistics."
       ],
-      "pricing": "Free core, no ads, no tracking. An optional monthly subscription, Earth Atlas Plus (US$2.99 per month, no free trial, cancel any time in your store account), opens the rest of the app. In the browser demo here every game can be tried free for 90 seconds.",
+      "pricing": "Free: Mystery Landing, Sky Courier, Pin Drop, Globe Hunt, Newsroom Desk, the Classical quizzes on capitals and the globe, the country atlas, the passport and four picture games. Earth Atlas Plus, an optional monthly auto-renewing subscription (US$2.99 a month, price varies by country, no free trial, cancel any time in your store account), opens Summit and River Hunt, Supply Planner, Route Builder, six more picture games and the Classical quizzes on borders, land area and population. No advertising and no tracking.",
       "games": [
         {
           "id": "capitals",
           "title": "Capital Cities",
           "free": true,
           "blurb": "The country on its map and flag, three city cards with clues."
-        },
-        {
-          "id": "map",
-          "title": "Find It on the Map",
-          "blurb": "Put every country in its place."
         },
         {
           "id": "sizes",
@@ -52,12 +48,14 @@
         {
           "id": "wild-range",
           "title": "Which Animal Lives Here?",
-          "blurb": "Read the range map, spot the animal."
+          "blurb": "Read the range map, spot the animal.",
+          "free": true
         },
         {
           "id": "waters",
           "title": "Which River or Lake?",
-          "blurb": "Follow the water across the map."
+          "blurb": "Follow the water across the map.",
+          "free": true
         },
         {
           "id": "mountains",
@@ -67,7 +65,8 @@
         {
           "id": "climate",
           "title": "What's the Weather Like?",
-          "blurb": "Pin a city, pick its climate."
+          "blurb": "Pin a city, pick its climate.",
+          "free": true
         },
         {
           "id": "food",
@@ -120,7 +119,8 @@
           "src": "apps/earth-atlas/img/shots/phone-08-passport.webp",
           "alt": "Passport: your stamps and planes"
         }
-      ]
+      ],
+      "gamesLabel": "picture games"
     }
   ]
 }
